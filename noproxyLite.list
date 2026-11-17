@@ -1,4 +1,4 @@
-# 代理补充列表
+@# 代理补充列表
 
 # 域名后缀匹配
 DOMAIN-SUFFIX,minguoqiren.la
@@ -33,7 +33,6 @@ DOMAIN-SUFFIX,media.emby.pro
 
 # 域名关键字匹配
 DOMAIN-KEYWORD,m-team
-DOMAIN-KEYWORD,xyz
 
 # IP匹配
 IP-CIDR,192.33.15.1/24,no-resolve
